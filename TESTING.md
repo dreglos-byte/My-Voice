@@ -1,0 +1,3 @@
+# Device acceptance checklist
+
+Serve via HTTPS. On iPhone 7 Plus confirm installed iOS version (target 15). Open Safari and Add to Home Screen. Test all boards, typing, urgent buttons, undo, clear, both parent recordings, exact phrase playback, unrecorded speech, photo import, favorites, backup and restore. Close and reopen; test persistence. Enable airplane mode and repeat launch and speech tests. Check microphone permissions and audio format. Parent confirmation is only an accidental-change guard, not authentication. Category items currently use text rather than individual stock pictures. No AI cloning or predictive keyboard implemented. Do not rely on app until device tests pass; preserve existing communication options. Keep backups private. Hosting not configured.
