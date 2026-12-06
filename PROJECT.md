@@ -1,0 +1,3 @@
+# My Voice V1.0
+
+Personal AAC app for iPhone 7 Plus, target iOS 15. English, offline-first, no accounts or ads. Picture and word boards, free typing, immediate yes/no/stop/help, stable tile positions. Parent-managed vocabulary and photos. Dad and Mom recordings stored locally, never committed; exact recorded phrases preferred, standard speech fallback for other text. No cloud cloning in initial version. Backup/restore and protected settings required before daily reliance. Test on actual iPhone: offline launch, microphone, playback, speech fallback, persistence, backup and accessibility. Do not treat prototype as a replacement for existing communication methods. Hosting must use HTTPS; private GitHub Pages availability depends on plan.
